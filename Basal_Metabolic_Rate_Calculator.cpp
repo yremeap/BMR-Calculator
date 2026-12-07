@@ -1,7 +1,3 @@
-// Erinn Aemery A. Pineda
-// 8 - Adelfa
-// Exercise 1
-
 #include <iostream>
 using namespace std;
 
